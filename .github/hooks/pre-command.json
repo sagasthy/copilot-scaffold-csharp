@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "${workspaceFolder}/.github/hooks/pre-command.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}

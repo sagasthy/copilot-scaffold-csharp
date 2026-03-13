@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "${workspaceFolder}/.github/hooks/post-edit.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}
